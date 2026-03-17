@@ -1,0 +1,3 @@
+ALTER TABLE recipes
+ALTER COLUMN created_at
+DROP DEFAULT;
